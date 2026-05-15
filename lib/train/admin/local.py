@@ -1,0 +1,25 @@
+class EnvironmentSettings:
+    def __init__(self):
+        self.workspace_dir = '/data/cyh/maeteacher'    # Base directory for saving network checkpoints.
+        self.tensorboard_dir = '/data/cyh/maeteacher/tensorboard'    # Directory for tensorboard files.
+        self.pretrained_networks = '/data/cyh/maeteacher/pretrained_networks'
+        self.lasot_dir = '/data2/lasot'
+        self.got10k_dir = '/data2/got10k/train'
+        self.got10k_val_dir = '/data2/got10k/val'
+        self.lasot_lmdb_dir = '/data2/lasot_lmdb'
+        self.got10k_lmdb_dir = '/data2/got10k_lmdb'
+        self.trackingnet_dir = '/data2/trackingnet'
+        self.trackingnet_lmdb_dir = '/data2/trackingnet_lmdb'
+        self.coco_dir = '/data2/coco'
+        self.coco_lmdb_dir = '/data2/coco_lmdb'
+        self.lvis_dir = ''
+        self.sbd_dir = ''
+        self.imagenet_dir = '/data2/vid'
+        self.imagenet_lmdb_dir = '/data2/vid_lmdb'
+        self.imagenetdet_dir = ''
+        self.ecssd_dir = ''
+        self.hkuis_dir = ''
+        self.msra10k_dir = ''
+        self.davis_dir = ''
+        self.youtubevos_dir = ''
+        self.vasttrack_dir = '/data2/vasttrack'
